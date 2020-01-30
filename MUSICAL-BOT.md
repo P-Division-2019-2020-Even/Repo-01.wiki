@@ -1,7 +1,7 @@
 # ** TAMBOURINE PLAYING BOT**
 **Need statement:** A Instrumentalist demands for a Tambourine playing bot to help him out in his concerts, so he wishes for a musical bot.
 
-### 1.Problem Definition
+### 1.1.Problem Definition
 |Si.No|Question|Answer|Objective/Function/constraint |
 |-----|--------|------|------------------------------|
 |1.|What should the be the cost of the machine?|Not more than 3000 rupees|Constraint|
