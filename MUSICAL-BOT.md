@@ -15,6 +15,16 @@
 |9.|Should there be a holder provided?|Yes|Function| 
 |10.|Should the machine be user friendly?|Yes|Objective|
 
+
+### 1.2 Basic Survey and Requirements
+|Observations from Surveys|Requirements|
+|-------------------------|------------|
+|Machine handling|Mobile|
+|No. of tunes|It should play 1-2 tunes|
+|Cost|It should be built within the specified cost|
+|Size| 1.5x1.5x1 feet|
+
+
 ### 1.3 IDENTIFYING CLIENT'S OBJECTIVES
 |Sl.No|Objectives|
 |-----|----------|
@@ -23,12 +33,20 @@
 |3.|Machine should be provided with a power supply|
 |4.|Machine should be user friendly|
 
+
+**_Problem Definition 1.1:_** Design a manually handled machine which is portable, which should be provided with a power supply.
+
+
 ### 1.4 IDENTIFY CONSTRAINTS
 |Sl.No|Constraints|
 |-----|-----------|
 |1.|The cost of machine should not exceed Rs.3000|
 |2.|The dimension of the machine should be about 2 cubic feet|
-|3.|The machine should work of 3 hours continuously|
+|3.|The machine should work for 3 hours continuously|
+
+**_Problem definition 1.2:_** Design a Musical bot which costs about Rs.3000, which is of the dimension 2 cubic feet. The machine should work for 3 hours.
+
+
 
 ### 1.5 ESTABLISH FUNCTION
 |Sl.No|Function|
@@ -38,6 +56,4 @@
 |3.|There should be a holder provided|
 
 
-# _**#  MUSICAL BOT**_
-
-Design a musical bot which plays a tambourine. The bot should be handled manually and should be operated with power supply. The bot cost shouldn't exceed the cost of 3000 and size of (1.5x1.5x1)feet. The bot should be able to play for 3 hours. The bot should provide the option to choose the tune to be played. The bot should be portable. It should be able to play 2 tunes repeating twice.
+**_Problem definition 1.3:_** Design a musical bot which plays a tambourine. The bot should be handled manually and should be operated with power supply. The bot cost shouldn't exceed the cost of 3000 and size of (1.5x1.5x1)feet. The bot should be able to play for 3 hours. The bot should provide the option to choose the tune to be played. The bot should be portable. It should be able to play 2 tunes repeating twice.
