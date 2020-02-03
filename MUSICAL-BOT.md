@@ -64,7 +64,7 @@
 |-----|---------|-----|-----|-----|-----|
 |1.|Instrument holder|Stand|Clamp|||
 |2.|Drumsticks holder|![clips](https://user-images.githubusercontent.com/59958253/73641602-42eba680-4696-11ea-9309-0f2a8540c37a.jpeg)Clips|![stickholder](https://user-images.githubusercontent.com/59958253/73642111-200dc200-4697-11ea-83e2-20bdb9718f8a.jpeg)Holder|Robotic arm||
-|3.|Indication|LED|Buzz|Speaker|![Displaypad](https://user-images.githubusercontent.com/59958253/73642659-16388e80-4698-11ea-985a-48b585227941.jpeg)
+|3.|Indication|LED|![Buzzer](https://user-images.githubusercontent.com/59958253/73642857-7af3e900-4698-11ea-9a81-c97a04e8b69c.jpeg)Buzz|Speaker|![Displaypad](https://user-images.githubusercontent.com/59958253/73642659-16388e80-4698-11ea-985a-48b585227941.jpeg)
 Screen|
 |4.|User input|![Touchpad](https://user-images.githubusercontent.com/59958253/73642648-133d9e00-4698-11ea-93b2-bc15d67869ff.jpeg)Touch pad|Buttons|Voice input|![stitch](https://user-images.githubusercontent.com/59958253/73642142-2e5bde00-4697-11ea-92f0-512ed6753a6d.jpeg)Switch pad|
 |5.|Stick |Snail cam|Star cam|
