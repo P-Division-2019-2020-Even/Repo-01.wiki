@@ -62,7 +62,7 @@
 ### Establishing Means-Morphological chart
 |Sl.no|Functions|Mean1|mean2|mean3|mean4|
 |-----|---------|-----|-----|-----|-----|
-|1.|Instrument holder|Stand|![clamp](https://user-images.githubusercontent.com/59958253/73644371-40d81680-469b-11ea-9a29-66baf34727ad.jpeg)Clamp|||
+|1.|Instrument holder|Stand|![clamp](https://user-images.githubusercontent.com/59958253/73644371-40d81680-469b-11ea-9a29-66baf34727ad.jpeg)Clamp|
 |2.|Drumsticks holder|![clips](https://user-images.githubusercontent.com/59958253/73641602-42eba680-4696-11ea-9309-0f2a8540c37a.jpeg)Clips|![stickholder](https://user-images.githubusercontent.com/59958253/73642111-200dc200-4697-11ea-83e2-20bdb9718f8a.jpeg)Holder|![arm](https://user-images.githubusercontent.com/59958253/73644875-366a4c80-469c-11ea-9f2f-68290ef18419.jpeg)Robotic arm|
 |3.|Indication|![LED](https://user-images.githubusercontent.com/59958253/73643830-3406f300-469a-11ea-85bc-2894b6a73a8f.jpeg)LED|![Buzzer](https://user-images.githubusercontent.com/59958253/73642857-7af3e900-4698-11ea-9a81-c97a04e8b69c.jpeg)Buzz|Speaker|![Displaypad](https://user-images.githubusercontent.com/59958253/73642659-16388e80-4698-11ea-985a-48b585227941.jpeg)
 Screen|
@@ -74,9 +74,7 @@ Stepper motor|
 
 
 
-![touch](https://user-images.githubusercontent.com/59958253/73644871-3407f280-469c-11ea-9b74-f5f3f88cf794.jpeg)
-![arm](https://user-images.githubusercontent.com/59958253/73644875-366a4c80-469c-11ea-9f2f-68290ef18419.jpeg)
-![snailcam](https://user-images.githubusercontent.com/59958253/73644940-53068480-469c-11ea-81e5-79a20823d775.jpeg)
+
 
 
 
