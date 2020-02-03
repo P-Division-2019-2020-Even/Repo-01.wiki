@@ -4,4 +4,4 @@ As we are living in 21st century humans are mostly depended on technology. Techn
 
 A robot is a machine especially one programmable by a computer capable of carrying out a complex series of actions automatically Robots can be guided by an external control device or the control may be embedded within. Robots may be constructed on the lines of human form, but most robots are machines designed to perform a task with no regard to their aesthetics.
 
-Here is small robot which can play musical instruments called musical bot, which will help the user in playing various instruments. Musical bot is basically a robot which helps a person in creating a band without human resource.
+Here is small robot which can play musical instruments like tambourine called tambourine musical bot, which will help the user in playing tambourine. Tambourine Musical bot is basically a robot which helps a person in plating music by tambourine without human interference.
