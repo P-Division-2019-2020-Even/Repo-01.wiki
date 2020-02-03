@@ -59,5 +59,11 @@
 **_Problem definition 1.3:_** Design a musical bot which plays a tambourine. The bot should be handled manually and should be operated with power supply. The bot cost shouldn't exceed the cost of 3000 and size of (1.5x1.5x1)feet. The bot should be able to play for 3 hours. The bot should provide the option to choose the tune to be played. The bot should be portable. It should be able to play 2 tunes repeating twice.
 
 
-Establishing Means-Morp
-||||
+### Establishing Means-Morphological chart
+|Sl.no|Functions|Mean1|mean2|mean3|mean4|
+|-----|---------|-----|-----|-----|-----|
+|1.|Instrument holder|Stand|Clamp|||
+|2.|Drumsticks holder|Clips|Holder|Robotic arm||
+|3.|Indication|LED|Buzz|Speaker|Screen|
+|4.|User input|Touch pad|Buttons|Voice input||
+|5.|Stick |Snail cam|Star cam|Servo motor|Stepper motor|
