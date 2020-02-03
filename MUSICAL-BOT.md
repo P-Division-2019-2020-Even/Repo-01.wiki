@@ -1,5 +1,5 @@
 # 1.Problem Definition
-# ** TAMBOURINE PLAYING BOT**
+# TAMBOURINE PLAYING BOT
 **Need statement:** A Instrumentalist demands for a Tambourine playing bot to help him out in his concerts, so he wishes for a musical bot.
 
 ### 1.1.Problem Definition
@@ -60,8 +60,8 @@
 **_Problem definition 1.3:_** Design a musical bot which plays a tambourine. The bot should be handled manually and should be operated with power supply. The bot cost shouldn't exceed the cost of 3000 and size of (1.5x1.5x1)feet. The bot should be able to play for 3 hours. The bot should provide the option to choose the tune to be played. The bot should be portable. It should be able to play 2 tunes repeating twice.
 
 
-2.Conceputal Designe And Product Architecture:
-2.1 Establishing Functions:
+# 2.Conceputal Designe And Product Architecture:
+## 2.1 Establishing Functions:
 |Sl.no|Functions|
 |-----|---------|
 
