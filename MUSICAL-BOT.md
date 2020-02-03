@@ -65,5 +65,6 @@
 |1.|Instrument holder|Stand|Clamp|||
 |2.|Drumsticks holder|![clips](https://user-images.githubusercontent.com/59958253/73641602-42eba680-4696-11ea-9309-0f2a8540c37a.jpeg)Clips|![stickholder](https://user-images.githubusercontent.com/59958253/73642111-200dc200-4697-11ea-83e2-20bdb9718f8a.jpeg)Holder|Robotic arm||
 |3.|Indication|LED|Buzz|Speaker|Screen|
-|4.|User input|Touch pad|Buttons|Voice input||
-|5.|Stick |Snail cam|Star cam|Servo motor|Stepper motor|
+|4.|User input|Touch pad|Buttons|Voice input|![stitch](https://user-images.githubusercontent.com/59958253/73642142-2e5bde00-4697-11ea-92f0-512ed6753a6d.jpeg)Switch pad|
+|5.|Stick |Snail cam|Star cam|
+![Servo](https://user-images.githubusercontent.com/59958253/73642154-3287fb80-4697-11ea-97cd-cc4e5118a2dd.jpeg)Servo motor|Stepper motor|
