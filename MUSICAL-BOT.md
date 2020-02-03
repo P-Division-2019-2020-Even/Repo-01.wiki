@@ -63,7 +63,7 @@
 |Sl.no|Functions|Mean1|mean2|mean3|mean4|
 |-----|---------|-----|-----|-----|-----|
 |1.|Instrument holder|Stand|Clamp|||
-|2.|Drumsticks holder|Clips|Holder|Robotic arm||
+|2.|Drumsticks holder|![clips](https://user-images.githubusercontent.com/59958253/73641602-42eba680-4696-11ea-9309-0f2a8540c37a.jpeg)Clips|Holder|Robotic arm||
 |3.|Indication|LED|Buzz|Speaker|Screen|
 |4.|User input|Touch pad|Buttons|Voice input||
 |5.|Stick |Snail cam|Star cam|Servo motor|Stepper motor|
