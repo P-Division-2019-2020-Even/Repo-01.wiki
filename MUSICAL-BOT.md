@@ -63,10 +63,10 @@
 |Sl.no|Functions|Mean1|mean2|mean3|mean4|
 |-----|---------|-----|-----|-----|-----|
 |1.|Instrument holder|Stand|![clamp](https://user-images.githubusercontent.com/59958253/73644371-40d81680-469b-11ea-9a29-66baf34727ad.jpeg)Clamp|||
-|2.|Drumsticks holder|![clips](https://user-images.githubusercontent.com/59958253/73641602-42eba680-4696-11ea-9309-0f2a8540c37a.jpeg)Clips|![stickholder](https://user-images.githubusercontent.com/59958253/73642111-200dc200-4697-11ea-83e2-20bdb9718f8a.jpeg)Holder|Robotic arm||
+|2.|Drumsticks holder|![clips](https://user-images.githubusercontent.com/59958253/73641602-42eba680-4696-11ea-9309-0f2a8540c37a.jpeg)Clips|![stickholder](https://user-images.githubusercontent.com/59958253/73642111-200dc200-4697-11ea-83e2-20bdb9718f8a.jpeg)Holder|![arm](https://user-images.githubusercontent.com/59958253/73644875-366a4c80-469c-11ea-9f2f-68290ef18419.jpeg)Robotic arm|
 |3.|Indication|![LED](https://user-images.githubusercontent.com/59958253/73643830-3406f300-469a-11ea-85bc-2894b6a73a8f.jpeg)LED|![Buzzer](https://user-images.githubusercontent.com/59958253/73642857-7af3e900-4698-11ea-9a81-c97a04e8b69c.jpeg)Buzz|Speaker|![Displaypad](https://user-images.githubusercontent.com/59958253/73642659-16388e80-4698-11ea-985a-48b585227941.jpeg)
 Screen|
-|4.|User input|![Touchpad](https://user-images.githubusercontent.com/59958253/73642648-133d9e00-4698-11ea-93b2-bc15d67869ff.jpeg)Touch pad|Buttons|![speaker](https://user-images.githubusercontent.com/59958253/73645267-f6f03000-469c-11ea-8201-b6533a96237c.jpeg)
+|4.|User input|![Touchpad](https://user-images.githubusercontent.com/59958253/73642648-133d9e00-4698-11ea-93b2-bc15d67869ff.jpeg)Buttons|![touch](https://user-images.githubusercontent.com/59958253/73644871-3407f280-469c-11ea-9b74-f5f3f88cf794.jpeg)Touch pad|![speaker](https://user-images.githubusercontent.com/59958253/73645267-f6f03000-469c-11ea-8201-b6533a96237c.jpeg)
 Voice input|![switch](https://user-images.githubusercontent.com/59958253/73644378-45043400-469b-11ea-89e4-3d363f5fe961.jpeg)Switch pad|
 |5.|Stick -----|![snailcam](https://user-images.githubusercontent.com/59958253/73644368-3e75bc80-469b-11ea-9309-8aca7affee5a.jpeg)Snail cam|Star cam|
 ![Servo](https://user-images.githubusercontent.com/59958253/73642154-3287fb80-4697-11ea-97cd-cc4e5118a2dd.jpeg)Servo motor|![Stepper](https://user-images.githubusercontent.com/59958253/73643850-3ec18800-469a-11ea-98aa-b5eeeb30c7ca.jpeg)
@@ -74,7 +74,9 @@ Stepper motor|
 
 
 
-
+![touch](https://user-images.githubusercontent.com/59958253/73644871-3407f280-469c-11ea-9b74-f5f3f88cf794.jpeg)
+![arm](https://user-images.githubusercontent.com/59958253/73644875-366a4c80-469c-11ea-9f2f-68290ef18419.jpeg)
+![snailcam](https://user-images.githubusercontent.com/59958253/73644940-53068480-469c-11ea-81e5-79a20823d775.jpeg)
 
 
 
